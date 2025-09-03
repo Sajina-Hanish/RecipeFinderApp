@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Backend.Controllers.RecipesController",
+    "Method": "SearchRecipes",
+    "RelativePath": "api/Recipes/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ingredients",
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
