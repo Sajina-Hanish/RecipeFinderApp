@@ -2,7 +2,6 @@
 <img width="1902" height="871" alt="Screenshot 2025-10-11 204058" src="https://github.com/user-attachments/assets/8b43c860-7ac9-4c40-95f0-d8b575f755b9" />
 <br>
 <h1><b>RecipeFinder</b></h1>
-<br>
 <h3>
 Built with React and .NET Web API, integrated to Third party backend using Spoonacular API
 <br>
