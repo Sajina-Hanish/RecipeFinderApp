@@ -6,11 +6,13 @@
 <br>
 <h1><b>RecipeFinder</b></h1>
 <br>
+<br>
+<h3>
 Built with React and .NET Web API, integrated to Third party backend using Spoonacular API
 <br>
-<br>
 RecipeFinder is a full-stack web application that allows users to search for recipes by ingredients or dish names using a public recipe API. It displays recipe details such as ingredients, instructions, and images. The app features a responsive design, dynamic data fetching, and state management using React hooks like useState and useEffect. It highlights skills in API integration, UI development, and interactive frontend design.
-
+<br>
 The .NET Web API handles recipe data fetching, filtering, and API communication, while the React frontend displays recipes, ingredients, and cooking instructions in a user-friendly interface.
-
+<br>
 Technologies used: React, .NET Web API, Spoonacular API.
+</h3>
