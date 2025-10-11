@@ -6,7 +6,6 @@
 <br>
 <h1><b>RecipeFinder</b></h1>
 <br>
-<br>
 <h3>
 Built with React and .NET Web API, integrated to Third party backend using Spoonacular API
 <br>
